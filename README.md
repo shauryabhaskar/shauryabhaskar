@@ -8,7 +8,7 @@ If a concept interests me, I’ll experiment with it, refine it, and ship it.
 
 My primary tech stack consists of Python, Java, Stable Diffusion XL, LoRA, ControlNet, and OpenCV. My favorite tools are VS Code, Jupyter Notebook, and GitHub Copilot.
 
-I have a number of pinned projects, but my favorite is Comic Crafter AI.
+I have a number of pinned projects, but my favorite is Yappit.
 
 More projects are on the way, and I’m also getting into cybersecurity.
 
